@@ -1,1 +1,5 @@
-{}
+{
+ "speed": "v=\\frac{d}{t}",
+ "sci": "a\\times10^{n},\\quad 1\\le a<10",
+ "density": "\\rho=\\frac{m}{V}"
+}

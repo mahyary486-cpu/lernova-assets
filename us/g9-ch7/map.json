@@ -1,1 +1,59 @@
-{}
+{
+ "24": {
+  "fig": "histogram-q24",
+  "when": "q"
+ },
+ "26": {
+  "fig": "boxplot-q26",
+  "when": "after",
+  "formulas": [
+   "iqr"
+  ]
+ },
+ "28": {
+  "fig": "stemleaf-q28",
+  "when": "q"
+ },
+ "31": {
+  "formulas": [
+   "mean"
+  ]
+ },
+ "35": {
+  "formulas": [
+   "iqr"
+  ]
+ },
+ "36": {
+  "formulas": [
+   "mean"
+  ]
+ },
+ "40": {
+  "formulas": [
+   "iqr"
+  ]
+ },
+ "43": {
+  "fig": "fit-line",
+  "when": "q"
+ },
+ "44": {
+  "fig": "fit-line",
+  "when": "q"
+ },
+ "47": {
+  "formulas": [
+   "residual"
+  ],
+  "fig": "residual-q47",
+  "when": "q"
+ },
+ "50": {
+  "formulas": [
+   "residual"
+  ],
+  "fig": "residual-q50",
+  "when": "q"
+ }
+}

@@ -1,1 +1,36 @@
-{}
+{
+ "9": {
+  "formulas": [
+   "sci"
+  ]
+ },
+ "10": {
+  "formulas": [
+   "sci"
+  ]
+ },
+ "15": {
+  "formulas": [
+   "sci"
+  ]
+ },
+ "20": {
+  "formulas": [
+   "density"
+  ]
+ },
+ "31": {
+  "formulas": [
+   "sci"
+  ]
+ },
+ "38": {
+  "fig": "dt-q38",
+  "when": "q"
+ },
+ "48": {
+  "formulas": [
+   "sci"
+  ]
+ }
+}

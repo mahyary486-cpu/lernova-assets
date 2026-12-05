@@ -1,1 +1,104 @@
-{}
+{
+ "4": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "5": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "6": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "7": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "8": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "9": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "14": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "19": {
+  "fig": "fbd-q19",
+  "when": "q",
+  "formulas": [
+   "net"
+  ]
+ },
+ "25": {
+  "formulas": [
+   "weight"
+  ]
+ },
+ "26": {
+  "formulas": [
+   "weight"
+  ]
+ },
+ "27": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "33": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "34": {
+  "fig": "fbd-q34",
+  "when": "q",
+  "formulas": [
+   "net"
+  ]
+ },
+ "35": {
+  "fig": "fbd-q35",
+  "when": "q",
+  "formulas": [
+   "net",
+   "newton2"
+  ]
+ },
+ "40": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "45": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "46": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "49": {
+  "formulas": [
+   "newton2"
+  ]
+ },
+ "50": {
+  "formulas": [
+   "newton2"
+  ]
+ }
+}

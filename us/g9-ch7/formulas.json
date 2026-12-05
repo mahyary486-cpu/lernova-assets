@@ -1,1 +1,5 @@
-{}
+{
+ "mean": "\\bar{x}=\\frac{\\sum x}{n}",
+ "iqr": "IQR=Q_3-Q_1",
+ "residual": "\\text{residual}=y_{\\text{actual}}-y_{\\text{predicted}}"
+}

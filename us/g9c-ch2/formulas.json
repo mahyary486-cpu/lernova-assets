@@ -1,1 +1,5 @@
-{}
+{
+ "mass": "A=Z+N",
+ "charge": "\\text{charge}=p-e",
+ "shell": "\\text{max e}^-=2n^2"
+}

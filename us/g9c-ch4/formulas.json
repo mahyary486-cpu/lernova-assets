@@ -1,1 +1,6 @@
-{}
+{
+ "molarity": "M=\\frac{n}{V}",
+ "moles": "n=\\frac{m}{M_r}",
+ "percent": "\\%\\,m/m=\\frac{m_{solute}}{m_{solution}}\\times100",
+ "dilution": "M_1V_1=M_2V_2"
+}

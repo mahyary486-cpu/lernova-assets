@@ -1,1 +1,7 @@
-{}
+{
+ "speed": "v=\\frac{d}{t}",
+ "accel": "a=\\frac{v_f-v_i}{t}",
+ "kin1": "v_f=v_i+at",
+ "kin2": "d=v_it+\\tfrac12at^2",
+ "area": "d=v\\,t"
+}

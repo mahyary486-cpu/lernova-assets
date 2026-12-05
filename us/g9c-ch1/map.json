@@ -1,1 +1,48 @@
-{}
+{
+ "8": {
+  "formulas": [
+   "density",
+   "volume"
+  ],
+  "fig": "cube-q8",
+  "when": "q"
+ },
+ "9": {
+  "formulas": [
+   "density",
+   "volume"
+  ],
+  "fig": "block-q9",
+  "when": "q"
+ },
+ "10": {
+  "formulas": [
+   "density"
+  ]
+ },
+ "25": {
+  "formulas": [
+   "density"
+  ]
+ },
+ "26": {
+  "formulas": [
+   "density"
+  ]
+ },
+ "27": {
+  "formulas": [
+   "density"
+  ]
+ },
+ "48": {
+  "formulas": [
+   "density"
+  ]
+ },
+ "50": {
+  "formulas": [
+   "density"
+  ]
+ }
+}

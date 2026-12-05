@@ -1,1 +1,121 @@
-{}
+{
+ "1": {
+  "fig": "quadrants-point",
+  "when": "after"
+ },
+ "6": {
+  "fig": "distance-triangle",
+  "when": "after",
+  "formulas": [
+   "distance"
+  ]
+ },
+ "9": {
+  "fig": "line-q9",
+  "when": "q",
+  "formulas": [
+   "slope"
+  ]
+ },
+ "10": {
+  "fig": "slope-types",
+  "when": "after"
+ },
+ "11": {
+  "fig": "slope-types",
+  "when": "after"
+ },
+ "12": {
+  "fig": "line-q12",
+  "when": "q",
+  "formulas": [
+   "slope"
+  ]
+ },
+ "13": {
+  "fig": "line-q13",
+  "when": "q",
+  "formulas": [
+   "slope"
+  ]
+ },
+ "16": {
+  "fig": "line-q16",
+  "when": "q",
+  "formulas": [
+   "slope"
+  ]
+ },
+ "17": {
+  "formulas": [
+   "slope"
+  ]
+ },
+ "18": {
+  "formulas": [
+   "slope-int"
+  ]
+ },
+ "19": {
+  "formulas": [
+   "slope-int"
+  ]
+ },
+ "20": {
+  "formulas": [
+   "slope-int"
+  ]
+ },
+ "21": {
+  "formulas": [
+   "slope-int"
+  ]
+ },
+ "23": {
+  "formulas": [
+   "slope"
+  ]
+ },
+ "26": {
+  "formulas": [
+   "standard"
+  ]
+ },
+ "27": {
+  "formulas": [
+   "slope-int"
+  ]
+ },
+ "28": {
+  "formulas": [
+   "point-slope",
+   "slope"
+  ]
+ },
+ "29": {
+  "formulas": [
+   "standard"
+  ]
+ },
+ "31": {
+  "formulas": [
+   "slope-int"
+  ]
+ },
+ "32": {
+  "formulas": [
+   "point-slope",
+   "slope"
+  ]
+ },
+ "33": {
+  "formulas": [
+   "slope",
+   "slope-int"
+  ]
+ },
+ "45": {
+  "fig": "slope-types",
+  "when": "after"
+ }
+}

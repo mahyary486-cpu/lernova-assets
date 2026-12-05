@@ -1,1 +1,48 @@
-{}
+{
+ "1": {
+  "fig": "states-of-matter",
+  "when": "after"
+ },
+ "2": {
+  "fig": "states-of-matter",
+  "when": "after"
+ },
+ "3": {
+  "fig": "states-of-matter",
+  "when": "after"
+ },
+ "5": {
+  "fig": "states-of-matter",
+  "when": "after"
+ },
+ "11": {
+  "fig": "states-of-matter",
+  "when": "after"
+ },
+ "16": {
+  "fig": "heating-curve",
+  "when": "q"
+ },
+ "17": {
+  "fig": "heating-curve",
+  "when": "q"
+ },
+ "18": {
+  "fig": "heating-curve",
+  "when": "q"
+ },
+ "19": {
+  "fig": "heating-q19",
+  "when": "q"
+ },
+ "29": {
+  "formulas": [
+   "heat"
+  ]
+ },
+ "34": {
+  "formulas": [
+   "heat"
+  ]
+ }
+}

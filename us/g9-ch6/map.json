@@ -1,1 +1,112 @@
-{}
+{
+ "1": {
+  "fig": "parabola-q1",
+  "when": "after"
+ },
+ "2": {
+  "fig": "parabola-q2",
+  "when": "after",
+  "formulas": [
+   "vertex"
+  ]
+ },
+ "3": {
+  "fig": "parabola-q3",
+  "when": "after"
+ },
+ "4": {
+  "fig": "parabola-q4",
+  "when": "after",
+  "formulas": [
+   "vertex"
+  ]
+ },
+ "5": {
+  "fig": "parabola-q5",
+  "when": "after",
+  "formulas": [
+   "vertex"
+  ]
+ },
+ "6": {
+  "fig": "parabola-q6",
+  "when": "after",
+  "formulas": [
+   "vertex"
+  ]
+ },
+ "7": {
+  "fig": "parabola-q7",
+  "when": "after"
+ },
+ "8": {
+  "formulas": [
+   "vertex"
+  ]
+ },
+ "9": {
+  "formulas": [
+   "vertex"
+  ]
+ },
+ "10": {
+  "fig": "roots-q10",
+  "when": "after"
+ },
+ "11": {
+  "fig": "roots-q11",
+  "when": "after"
+ },
+ "12": {
+  "fig": "roots-q12",
+  "when": "after"
+ },
+ "13": {
+  "fig": "roots-q13",
+  "when": "after"
+ },
+ "14": {
+  "fig": "roots-q14",
+  "when": "after"
+ },
+ "15": {
+  "formulas": [
+   "discriminant"
+  ]
+ },
+ "21": {
+  "formulas": [
+   "complete"
+  ]
+ },
+ "26": {
+  "formulas": [
+   "complete"
+  ]
+ },
+ "27": {
+  "formulas": [
+   "quadratic"
+  ]
+ },
+ "28": {
+  "formulas": [
+   "discriminant"
+  ]
+ },
+ "32": {
+  "formulas": [
+   "discriminant"
+  ]
+ },
+ "36": {
+  "formulas": [
+   "vertex"
+  ]
+ },
+ "39": {
+  "formulas": [
+   "vertex"
+  ]
+ }
+}

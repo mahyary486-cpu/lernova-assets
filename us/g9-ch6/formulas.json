@@ -1,1 +1,7 @@
-{}
+{
+ "quadratic": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+ "vertex": "x=-\\frac{b}{2a}",
+ "discriminant": "D=b^2-4ac",
+ "complete": "x^2+bx+\\left(\\frac{b}{2}\\right)^2=\\left(x+\\frac{b}{2}\\right)^2",
+ "zero-product": "ab=0\\Rightarrow a=0\\ \\text{or}\\ b=0"
+}

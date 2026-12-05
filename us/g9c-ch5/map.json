@@ -1,1 +1,94 @@
-{}
+{
+ "4": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "5": {
+  "fig": "ph-scale",
+  "when": "q",
+  "formulas": [
+   "h",
+   "ph"
+  ]
+ },
+ "6": {
+  "fig": "ph-scale",
+  "when": "q",
+  "formulas": [
+   "poh",
+   "sum"
+  ]
+ },
+ "7": {
+  "fig": "ph-scale",
+  "when": "q",
+  "formulas": [
+   "h",
+   "ph"
+  ]
+ },
+ "8": {
+  "fig": "ph-scale",
+  "when": "q",
+  "formulas": [
+   "h",
+   "ph"
+  ]
+ },
+ "12": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "13": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "19": {
+  "fig": "ph-scale",
+  "when": "q",
+  "formulas": [
+   "h",
+   "ph"
+  ]
+ },
+ "20": {
+  "fig": "ph-scale",
+  "when": "q",
+  "formulas": [
+   "h",
+   "ph"
+  ]
+ },
+ "21": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "26": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "29": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "30": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "44": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "45": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "47": {
+  "fig": "ph-scale",
+  "when": "q"
+ },
+ "50": {
+  "fig": "ph-scale",
+  "when": "q"
+ }
+}

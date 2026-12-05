@@ -1,1 +1,26 @@
-{}
+{
+ "2": {
+  "fig": "parallel-q2",
+  "when": "after"
+ },
+ "3": {
+  "fig": "cross-q3",
+  "when": "q"
+ },
+ "4": {
+  "fig": "graph-q4",
+  "when": "after"
+ },
+ "6": {
+  "fig": "system-q6",
+  "when": "after"
+ },
+ "44": {
+  "fig": "ineq-q44",
+  "when": "after"
+ },
+ "46": {
+  "fig": "ineq-q46",
+  "when": "after"
+ }
+}

@@ -1,1 +1,116 @@
-{}
+{
+ "4": {
+  "formulas": [
+   "mass"
+  ],
+  "fig": "atom-q4",
+  "when": "q"
+ },
+ "5": {
+  "formulas": [
+   "mass"
+  ],
+  "fig": "atom-q5",
+  "when": "q"
+ },
+ "6": {
+  "formulas": [
+   "mass"
+  ]
+ },
+ "8": {
+  "formulas": [
+   "mass"
+  ],
+  "fig": "atom-q8",
+  "when": "q"
+ },
+ "9": {
+  "formulas": [
+   "charge"
+  ],
+  "fig": "atom-q9",
+  "when": "q"
+ },
+ "10": {
+  "formulas": [
+   "charge"
+  ],
+  "fig": "atom-q10",
+  "when": "q"
+ },
+ "15": {
+  "formulas": [
+   "mass"
+  ]
+ },
+ "18": {
+  "fig": "atom-q18",
+  "when": "after"
+ },
+ "19": {
+  "formulas": [
+   "mass"
+  ]
+ },
+ "20": {
+  "formulas": [
+   "mass"
+  ]
+ },
+ "22": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "23": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "25": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "26": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "28": {
+  "formulas": [
+   "mass"
+  ],
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "29": {
+  "fig": "atom-q29",
+  "when": "q"
+ },
+ "31": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "32": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "35": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "36": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "38": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "41": {
+  "fig": "periodic-table",
+  "when": "q"
+ },
+ "50": {
+  "fig": "periodic-table",
+  "when": "q"
+ }
+}

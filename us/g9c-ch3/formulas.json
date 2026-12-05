@@ -1,1 +1,5 @@
-{}
+{
+ "heat": "Q=mc\\Delta T",
+ "fusion": "Q=mL_f",
+ "vapor": "Q=mL_v"
+}

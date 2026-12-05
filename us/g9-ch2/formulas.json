@@ -1,1 +1,7 @@
-{}
+{
+ "slope": "m=\\frac{y_2-y_1}{x_2-x_1}",
+ "slope-int": "y=mx+b",
+ "point-slope": "y-y_1=m(x-x_1)",
+ "standard": "Ax+By=C",
+ "distance": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+}

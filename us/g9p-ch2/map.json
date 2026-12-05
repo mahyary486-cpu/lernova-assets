@@ -1,1 +1,106 @@
-{}
+{
+ "4": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "6": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "7": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "8": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "9": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "10": {
+  "fig": "dt-q10",
+  "when": "q",
+  "formulas": [
+   "speed"
+  ]
+ },
+ "13": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "17": {
+  "formulas": [
+   "accel"
+  ]
+ },
+ "18": {
+  "formulas": [
+   "accel"
+  ]
+ },
+ "19": {
+  "fig": "vt-q19",
+  "when": "q",
+  "formulas": [
+   "area",
+   "speed"
+  ]
+ },
+ "20": {
+  "formulas": [
+   "kin1",
+   "kin2"
+  ]
+ },
+ "25": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "26": {
+  "fig": "dt-q26",
+  "when": "q",
+  "formulas": [
+   "speed"
+  ]
+ },
+ "34": {
+  "fig": "vt-q34",
+  "when": "q",
+  "formulas": [
+   "area"
+  ]
+ },
+ "36": {
+  "formulas": [
+   "speed"
+  ]
+ },
+ "39": {
+  "formulas": [
+   "kin1",
+   "kin2",
+   "speed"
+  ]
+ },
+ "47": {
+  "formulas": [
+   "accel"
+  ]
+ },
+ "50": {
+  "fig": "vt-q50",
+  "when": "q",
+  "formulas": [
+   "accel"
+  ]
+ }
+}

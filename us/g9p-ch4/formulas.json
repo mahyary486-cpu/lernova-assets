@@ -1,1 +1,7 @@
-{}
+{
+ "work": "W=Fd",
+ "ke": "KE=\\tfrac12mv^2",
+ "pe": "PE=mgh",
+ "power": "P=\\frac{W}{t}",
+ "ma": "MA=\\frac{F_{out}}{F_{in}}"
+}

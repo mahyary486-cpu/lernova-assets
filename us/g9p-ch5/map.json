@@ -1,1 +1,59 @@
-{}
+{
+ "2": {
+  "fig": "wave-anatomy",
+  "when": "after"
+ },
+ "4": {
+  "formulas": [
+   "wave"
+  ]
+ },
+ "5": {
+  "formulas": [
+   "wave"
+  ]
+ },
+ "6": {
+  "formulas": [
+   "wave"
+  ]
+ },
+ "7": {
+  "formulas": [
+   "period",
+   "wave"
+  ]
+ },
+ "8": {
+  "formulas": [
+   "wave"
+  ]
+ },
+ "9": {
+  "formulas": [
+   "wave"
+  ]
+ },
+ "19": {
+  "formulas": [
+   "wave"
+  ]
+ },
+ "25": {
+  "fig": "wave-anatomy",
+  "when": "after"
+ },
+ "28": {
+  "fig": "wave-anatomy",
+  "when": "after"
+ },
+ "40": {
+  "formulas": [
+   "period"
+  ]
+ },
+ "43": {
+  "fig": "transverse-longitudinal",
+  "when": "after"
+ }
+}
