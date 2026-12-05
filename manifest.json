@@ -1,0 +1,273 @@
+{
+ "banks": {
+  "us/g10-ch1": {
+   "files": 2,
+   "rev": "7c8dbd2a87"
+  },
+  "us/g10-ch2": {
+   "files": 2,
+   "rev": "5a6d690165"
+  },
+  "us/g10-ch3": {
+   "files": 2,
+   "rev": "37d3d0ff4e"
+  },
+  "us/g10-ch4": {
+   "files": 2,
+   "rev": "0b47a45702"
+  },
+  "us/g10-ch5": {
+   "files": 2,
+   "rev": "8fd9b82ea8"
+  },
+  "us/g10-ch6": {
+   "files": 2,
+   "rev": "184f67d14b"
+  },
+  "us/g10-ch7": {
+   "files": 2,
+   "rev": "e8e9259c8c"
+  },
+  "us/g10c-ch1": {
+   "files": 2,
+   "rev": "823a84e8da"
+  },
+  "us/g10c-ch2": {
+   "files": 2,
+   "rev": "f9293913c9"
+  },
+  "us/g10c-ch3": {
+   "files": 2,
+   "rev": "8c7fbfe4f3"
+  },
+  "us/g10c-ch4": {
+   "files": 2,
+   "rev": "1e2cb45c80"
+  },
+  "us/g10c-ch5": {
+   "files": 2,
+   "rev": "a24c7c1641"
+  },
+  "us/g10p-ch1": {
+   "files": 2,
+   "rev": "cf7dde49df"
+  },
+  "us/g10p-ch2": {
+   "files": 2,
+   "rev": "575c8c7657"
+  },
+  "us/g10p-ch3": {
+   "files": 2,
+   "rev": "c909fe9658"
+  },
+  "us/g10p-ch4": {
+   "files": 2,
+   "rev": "6be67026bf"
+  },
+  "us/g10p-ch5": {
+   "files": 2,
+   "rev": "b723df2dba"
+  },
+  "us/g11-ch1": {
+   "files": 2,
+   "rev": "792a5946cc"
+  },
+  "us/g11-ch2": {
+   "files": 2,
+   "rev": "8f07dfd8b4"
+  },
+  "us/g11-ch3": {
+   "files": 2,
+   "rev": "8ea69ec84a"
+  },
+  "us/g11-ch4": {
+   "files": 2,
+   "rev": "e8a571483c"
+  },
+  "us/g11-ch5": {
+   "files": 2,
+   "rev": "09cdb332e0"
+  },
+  "us/g11-ch6": {
+   "files": 2,
+   "rev": "0e11001cfa"
+  },
+  "us/g11-ch7": {
+   "files": 2,
+   "rev": "b3720a10fd"
+  },
+  "us/g11-ch8": {
+   "files": 2,
+   "rev": "ab40cb6627"
+  },
+  "us/g11c-ch1": {
+   "files": 2,
+   "rev": "04b9572e04"
+  },
+  "us/g11c-ch2": {
+   "files": 2,
+   "rev": "2d95726fe8"
+  },
+  "us/g11c-ch3": {
+   "files": 2,
+   "rev": "230ea36618"
+  },
+  "us/g11c-ch4": {
+   "files": 2,
+   "rev": "6eb86f4e64"
+  },
+  "us/g11c-ch5": {
+   "files": 2,
+   "rev": "69daebac24"
+  },
+  "us/g11p-ch1": {
+   "files": 2,
+   "rev": "592be4d862"
+  },
+  "us/g11p-ch2": {
+   "files": 2,
+   "rev": "8bd4842e02"
+  },
+  "us/g12-ch1": {
+   "files": 2,
+   "rev": "1387bc2ca2"
+  },
+  "us/g12-ch2": {
+   "files": 2,
+   "rev": "21563a6603"
+  },
+  "us/g12-ch3": {
+   "files": 2,
+   "rev": "d8bded7c7d"
+  },
+  "us/g12-ch4": {
+   "files": 2,
+   "rev": "0cbc6b6fff"
+  },
+  "us/g12-ch5": {
+   "files": 2,
+   "rev": "765a650ca6"
+  },
+  "us/g12-ch6": {
+   "files": 2,
+   "rev": "02c4a74bb7"
+  },
+  "us/g12-ch7": {
+   "files": 2,
+   "rev": "fe47e7c94d"
+  },
+  "us/g12-ch8": {
+   "files": 2,
+   "rev": "b349be65b6"
+  },
+  "us/g12c-ch1": {
+   "files": 2,
+   "rev": "60bd46cb3b"
+  },
+  "us/g12c-ch2": {
+   "files": 2,
+   "rev": "f6d164f0a2"
+  },
+  "us/g12c-ch3": {
+   "files": 2,
+   "rev": "0abb6cd2a4"
+  },
+  "us/g12c-ch4": {
+   "files": 2,
+   "rev": "95262ed4f2"
+  },
+  "us/g12c-ch5": {
+   "files": 2,
+   "rev": "0e35b23721"
+  },
+  "us/g12p-ch1": {
+   "files": 2,
+   "rev": "89c2d975ac"
+  },
+  "us/g12p-ch2": {
+   "files": 2,
+   "rev": "bad9217b7c"
+  },
+  "us/g12p-ch3": {
+   "files": 2,
+   "rev": "2b39844b2b"
+  },
+  "us/g12p-ch4": {
+   "files": 2,
+   "rev": "516f1cbc0e"
+  },
+  "us/g12p-ch5": {
+   "files": 2,
+   "rev": "86f34ad024"
+  },
+  "us/g9-ch1": {
+   "files": 2,
+   "rev": "4b7573281b"
+  },
+  "us/g9-ch2": {
+   "files": 2,
+   "rev": "521c7bbb7b"
+  },
+  "us/g9-ch3": {
+   "files": 2,
+   "rev": "a1e3cb3bc7"
+  },
+  "us/g9-ch4": {
+   "files": 2,
+   "rev": "88f4fa32b0"
+  },
+  "us/g9-ch5": {
+   "files": 2,
+   "rev": "3220040343"
+  },
+  "us/g9-ch6": {
+   "files": 2,
+   "rev": "3ad03a28cb"
+  },
+  "us/g9-ch7": {
+   "files": 2,
+   "rev": "4a5f438d53"
+  },
+  "us/g9c-ch1": {
+   "files": 2,
+   "rev": "0cb2065e08"
+  },
+  "us/g9c-ch2": {
+   "files": 2,
+   "rev": "a692335b6a"
+  },
+  "us/g9c-ch3": {
+   "files": 2,
+   "rev": "6f7c5d4582"
+  },
+  "us/g9c-ch4": {
+   "files": 2,
+   "rev": "28ad76b202"
+  },
+  "us/g9c-ch5": {
+   "files": 2,
+   "rev": "e04c70b8b2"
+  },
+  "us/g9p-ch1": {
+   "files": 2,
+   "rev": "949a23d8ca"
+  },
+  "us/g9p-ch2": {
+   "files": 2,
+   "rev": "39e1c02da8"
+  },
+  "us/g9p-ch3": {
+   "files": 2,
+   "rev": "1aef32daaf"
+  },
+  "us/g9p-ch4": {
+   "files": 2,
+   "rev": "5f24a63e1c"
+  },
+  "us/g9p-ch5": {
+   "files": 2,
+   "rev": "595a7bd228"
+  }
+ },
+ "version": 1
+}
