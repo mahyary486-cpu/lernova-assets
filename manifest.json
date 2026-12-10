@@ -1,273 +1,531 @@
 {
  "banks": {
   "us/g10-ch1": {
-   "files": 2,
-   "rev": "7c8dbd2a87"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10-ch2": {
-   "files": 2,
-   "rev": "5a6d690165"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10-ch3": {
-   "files": 2,
-   "rev": "37d3d0ff4e"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10-ch4": {
-   "files": 2,
-   "rev": "0b47a45702"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10-ch5": {
-   "files": 2,
-   "rev": "8fd9b82ea8"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10-ch6": {
-   "files": 2,
-   "rev": "184f67d14b"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10-ch7": {
-   "files": 2,
-   "rev": "e8e9259c8c"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10c-ch1": {
-   "files": 2,
-   "rev": "823a84e8da"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10c-ch2": {
-   "files": 2,
-   "rev": "f9293913c9"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10c-ch3": {
-   "files": 2,
-   "rev": "8c7fbfe4f3"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10c-ch4": {
-   "files": 2,
-   "rev": "1e2cb45c80"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10c-ch5": {
-   "files": 2,
-   "rev": "a24c7c1641"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10p-ch1": {
-   "files": 2,
-   "rev": "cf7dde49df"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10p-ch2": {
-   "files": 2,
-   "rev": "575c8c7657"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10p-ch3": {
-   "files": 2,
-   "rev": "c909fe9658"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10p-ch4": {
-   "files": 2,
-   "rev": "6be67026bf"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g10p-ch5": {
-   "files": 2,
-   "rev": "b723df2dba"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch1": {
-   "files": 2,
-   "rev": "792a5946cc"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch2": {
-   "files": 2,
-   "rev": "8f07dfd8b4"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch3": {
-   "files": 2,
-   "rev": "8ea69ec84a"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch4": {
-   "files": 2,
-   "rev": "e8a571483c"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch5": {
-   "files": 2,
-   "rev": "09cdb332e0"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch6": {
-   "files": 2,
-   "rev": "0e11001cfa"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch7": {
-   "files": 2,
-   "rev": "b3720a10fd"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11-ch8": {
-   "files": 2,
-   "rev": "ab40cb6627"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11c-ch1": {
-   "files": 2,
-   "rev": "04b9572e04"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11c-ch2": {
-   "files": 2,
-   "rev": "2d95726fe8"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11c-ch3": {
-   "files": 2,
-   "rev": "230ea36618"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11c-ch4": {
-   "files": 2,
-   "rev": "6eb86f4e64"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11c-ch5": {
-   "files": 2,
-   "rev": "69daebac24"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11p-ch1": {
-   "files": 2,
-   "rev": "592be4d862"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g11p-ch2": {
-   "files": 2,
-   "rev": "8bd4842e02"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch1": {
-   "files": 2,
-   "rev": "1387bc2ca2"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch2": {
-   "files": 2,
-   "rev": "21563a6603"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch3": {
-   "files": 2,
-   "rev": "d8bded7c7d"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch4": {
-   "files": 2,
-   "rev": "0cbc6b6fff"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch5": {
-   "files": 2,
-   "rev": "765a650ca6"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch6": {
-   "files": 2,
-   "rev": "02c4a74bb7"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch7": {
-   "files": 2,
-   "rev": "fe47e7c94d"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12-ch8": {
-   "files": 2,
-   "rev": "b349be65b6"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12c-ch1": {
-   "files": 2,
-   "rev": "60bd46cb3b"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12c-ch2": {
-   "files": 2,
-   "rev": "f6d164f0a2"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12c-ch3": {
-   "files": 2,
-   "rev": "0abb6cd2a4"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12c-ch4": {
-   "files": 2,
-   "rev": "95262ed4f2"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12c-ch5": {
-   "files": 2,
-   "rev": "0e35b23721"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12p-ch1": {
-   "files": 2,
-   "rev": "89c2d975ac"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12p-ch2": {
-   "files": 2,
-   "rev": "bad9217b7c"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12p-ch3": {
-   "files": 2,
-   "rev": "2b39844b2b"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12p-ch4": {
-   "files": 2,
-   "rev": "516f1cbc0e"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g12p-ch5": {
-   "files": 2,
-   "rev": "86f34ad024"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g9-ch1": {
-   "files": 2,
-   "rev": "4b7573281b"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g9-ch2": {
-   "files": 9,
-   "rev": "f6ecf9b034"
+   "files": {
+    "figures/distance-triangle.svg": "608c6b671d",
+    "figures/line-q12.svg": "4f4e71fed1",
+    "figures/line-q13.svg": "3b9709ff09",
+    "figures/line-q16.svg": "dfd4e0cad7",
+    "figures/line-q9.svg": "1f2c950412",
+    "figures/quadrants-point.svg": "d279504e59",
+    "figures/slope-types.svg": "cf7d642503",
+    "formulas.json": "9289412cf1",
+    "map.json": "ad8609cca1"
+   },
+   "rev": "23aec709d6"
   },
   "us/g9-ch3": {
-   "files": 8,
-   "rev": "22088806e5"
+   "files": {
+    "figures/cross-q3.svg": "8e91d8f714",
+    "figures/graph-q4.svg": "dc9fcbec0f",
+    "figures/ineq-q44.svg": "c147bb86c2",
+    "figures/ineq-q46.svg": "e49bca2055",
+    "figures/parallel-q2.svg": "1a29600c2c",
+    "figures/system-q6.svg": "95894c8dea",
+    "formulas.json": "5f36b2ea29",
+    "map.json": "194bc10764"
+   },
+   "rev": "827ac221a8"
   },
   "us/g9-ch4": {
-   "files": 2,
-   "rev": "88f4fa32b0"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g9-ch5": {
-   "files": 2,
-   "rev": "3220040343"
+   "files": {
+    "formulas.json": "5f36b2ea29",
+    "map.json": "5f36b2ea29"
+   },
+   "rev": "1f898074ed"
   },
   "us/g9-ch6": {
-   "files": 14,
-   "rev": "cfabbf3f66"
+   "files": {
+    "figures/parabola-q1.svg": "3d96e5552f",
+    "figures/parabola-q2.svg": "3cc6a0fef3",
+    "figures/parabola-q3.svg": "900d7a05eb",
+    "figures/parabola-q4.svg": "7d80e7104d",
+    "figures/parabola-q5.svg": "6f18951073",
+    "figures/parabola-q6.svg": "da07d414d9",
+    "figures/parabola-q7.svg": "7d80e7104d",
+    "figures/roots-q10.svg": "a835ddea53",
+    "figures/roots-q11.svg": "7f0f734523",
+    "figures/roots-q12.svg": "c995dbf46e",
+    "figures/roots-q13.svg": "38e8d831f2",
+    "figures/roots-q14.svg": "f699b1b5d1",
+    "formulas.json": "3c7fdea9c5",
+    "map.json": "3000964e44"
+   },
+   "rev": "734158ed54"
   },
   "us/g9-ch7": {
-   "files": 8,
-   "rev": "4d15dfbd0c"
+   "files": {
+    "figures/boxplot-q26.svg": "0114a7f917",
+    "figures/fit-line.svg": "5e30652376",
+    "figures/histogram-q24.svg": "c6763101d6",
+    "figures/residual-q47.svg": "d32aba8c91",
+    "figures/residual-q50.svg": "f65bec117f",
+    "figures/stemleaf-q28.svg": "7079c8c667",
+    "formulas.json": "c63c3f11e6",
+    "map.json": "15d715eed7"
+   },
+   "rev": "1c27048774"
   },
   "us/g9c-ch1": {
-   "files": 4,
-   "rev": "ec6d35b27e"
+   "files": {
+    "figures/block-q9.svg": "fbb03bfb5c",
+    "figures/cube-q8.svg": "03d1a487f1",
+    "formulas.json": "8942e0054c",
+    "map.json": "acebb27401"
+   },
+   "rev": "617fc93d85"
   },
   "us/g9c-ch2": {
-   "files": 10,
-   "rev": "56a0ef1fa2"
+   "files": {
+    "figures/atom-q10.svg": "e7411fa784",
+    "figures/atom-q18.svg": "2ad3159538",
+    "figures/atom-q29.svg": "d5522213eb",
+    "figures/atom-q4.svg": "04063512ad",
+    "figures/atom-q5.svg": "fbb58a97eb",
+    "figures/atom-q8.svg": "ce40e084dd",
+    "figures/atom-q9.svg": "dbaadb0b6e",
+    "figures/periodic-table.svg": "f3241a9aae",
+    "formulas.json": "2e2b19efa7",
+    "map.json": "af1a8cf918"
+   },
+   "rev": "0d7bbe1bd2"
   },
   "us/g9c-ch3": {
-   "files": 5,
-   "rev": "85748e6f56"
+   "files": {
+    "figures/heating-curve.svg": "838c3899e1",
+    "figures/heating-q19.svg": "dd812b10a8",
+    "figures/states-of-matter.svg": "5face40940",
+    "formulas.json": "a8f5b82316",
+    "map.json": "380a6a1932"
+   },
+   "rev": "f33a88d3e7"
   },
   "us/g9c-ch4": {
-   "files": 3,
-   "rev": "2ed2bbec83"
+   "files": {
+    "figures/solubility-curve.svg": "f22cdabc8d",
+    "formulas.json": "3eff6bb2ae",
+    "map.json": "b4ad6cfc59"
+   },
+   "rev": "b8a37f40b7"
   },
   "us/g9c-ch5": {
-   "files": 3,
-   "rev": "8abb3068dc"
+   "files": {
+    "figures/ph-scale.svg": "0cde98da34",
+    "formulas.json": "d6999e1d7e",
+    "map.json": "98acee2751"
+   },
+   "rev": "00ef85f395"
   },
   "us/g9p-ch1": {
-   "files": 3,
-   "rev": "c240a01108"
+   "files": {
+    "figures/dt-q38.svg": "daf6edb427",
+    "formulas.json": "3c23aed8d6",
+    "map.json": "ce7520ca41"
+   },
+   "rev": "79c21aa42a"
   },
   "us/g9p-ch2": {
-   "files": 7,
-   "rev": "5f43da6b6a"
+   "files": {
+    "figures/dt-q10.svg": "c58c4f87d6",
+    "figures/dt-q26.svg": "c5ffacb8d7",
+    "figures/vt-q19.svg": "b5a44666b4",
+    "figures/vt-q34.svg": "98f385c96b",
+    "figures/vt-q50.svg": "c098580ac6",
+    "formulas.json": "288d684da4",
+    "map.json": "b03e986cc3"
+   },
+   "rev": "8c306a0c2d"
   },
   "us/g9p-ch3": {
-   "files": 5,
-   "rev": "18a3cf08cc"
+   "files": {
+    "figures/fbd-q19.svg": "13427ab30d",
+    "figures/fbd-q34.svg": "9cbfe96d17",
+    "figures/fbd-q35.svg": "2af954dbeb",
+    "formulas.json": "204d53dd29",
+    "map.json": "f5b1b0ebed"
+   },
+   "rev": "f404b8825a"
   },
   "us/g9p-ch4": {
-   "files": 2,
-   "rev": "a6552fbed1"
+   "files": {
+    "formulas.json": "f90dca8ac9",
+    "map.json": "5035ad8764"
+   },
+   "rev": "936f5e7869"
   },
   "us/g9p-ch5": {
-   "files": 4,
-   "rev": "82ec80426c"
+   "files": {
+    "figures/transverse-longitudinal.svg": "34f024fcc6",
+    "figures/wave-anatomy.svg": "953b41ba72",
+    "formulas.json": "10fb2c8a4a",
+    "map.json": "23b4651b00"
+   },
+   "rev": "285c4f8b1c"
   }
  },
- "version": 2
+ "version": 3
 }
